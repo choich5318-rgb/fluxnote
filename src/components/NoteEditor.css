@@ -1,0 +1,19 @@
+/* Tailwind CSS로 대부분의 스타일이 처리됨 */
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .flex {
+    flex-direction: column;
+  }
+
+  .text-3xl {
+    font-size: 1.5rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-3xl {
+    font-size: 1.25rem !important;
+  }
+}
+

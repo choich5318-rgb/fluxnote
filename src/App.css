@@ -1,0 +1,16 @@
+/* Tailwind CSS로 대부분의 스타일이 처리되므로 최소한의 커스텀 스타일만 유지 */
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .flex {
+    flex-direction: column;
+  }
+
+  .w-\[350px\] {
+    width: 100%;
+    max-height: 40vh;
+    border-right: none !important;
+    border-bottom: 1px solid #e5e7eb !important;
+  }
+}
+
